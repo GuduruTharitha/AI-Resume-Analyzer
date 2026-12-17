@@ -4,6 +4,10 @@ An NLP-based web application that analyzes resumes
 against job descriptions and provides text similarity,
 technical skill matching, and improvement suggestions.
 
+## 🌐 Live Demo
+
+[Launch AI Resume Analyzer](https://tharitha-ai-resume-analyzer.streamlit.app)
+
 ## 🚀 Features
 
 - PDF resume upload and text extraction
